@@ -1,3 +1,5 @@
+<a rel="me" href="https://tech.lgbt/@cath">Fediverse</a>.
+
 <p align="center">
   <a href="https://github.com/Fryrvo">
     <img src="https://cdn.fryrvo.com/assets/fryrvo_branding/cath_things2.png" alt="cath"/>
